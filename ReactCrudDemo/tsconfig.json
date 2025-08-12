@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "module": "es2015",
+    "moduleResolution": "node",
+    "target": "es2017", // or "es2018", "es2020", etc.
+    "lib": [ "dom", "es2017" ], // include at least "es2017"
+    "jsx": "react",
+    "sourceMap": true,
+    "skipDefaultLibCheck": true,
+    "strict": true,
+    "types": [ "webpack-env" ],
+    "noImplicitAny": false
+  },
+  "exclude": [
+    "bin",
+    "node_modules"
+  ]
+}
